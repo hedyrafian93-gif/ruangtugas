@@ -4,7 +4,7 @@ Portal pembelajaran SMA versi HTML mandiri. Situs ini merupakan demo interaktif 
 
 ## Menjalankan lokal
 
-Buka `index.html` di browser. Pilih akun contoh pada halaman masuk. Kata sandi demo tersedia di halaman masuk.
+Buka `index.html` di browser. Pilih akun contoh pada halaman masuk untuk mengisi email dan kata sandi. Kata sandi demo adalah `RuangTugasLokal!2026`.
 
 ## GitHub Pages
 
